@@ -1,0 +1,70 @@
+# Колода: lesson-05 — путешествие, учёба, впечатления
+# формат: слово | перевод | /транскрипция/ | пример EN | пример RU
+#
+# Оговорки к списку с урока:
+#
+# * sometimes, often, usually, rare, quiet, somewhere, unfortunately уже были
+#   в колодах frequency и lesson — повторно не заводятся. Карточка у слова
+#   одна, иначе прогресс делился бы надвое.
+# * «Tasted — пробовал на вкус» — прошедшее время. Словарная форма taste.
+# * «Expectations» — множественное; единственное expectation уже встречалось
+#   в lesson-02 как high expectation.
+# * princedom — слово редкое, в живой речи княжество почти всегда principality.
+#   Оставлено как в конспекте, но знать стоит оба.
+# * ring уже есть как глагол «звонить» (ring — rang — rung). Значение
+#   «кольцо» дописано в ту же карточку, новой не заводим.
+#
+# Две пары, на которых спотыкаются чаще всего:
+#   whole и hole читаются одинаково — /həʊl/, «хоул». Разводит только смысл.
+#   В castle буква t не читается: /ˈkɑːsl/, «ка́сэл».
+
+# --- поездка ---
+resort | курорт | /rɪˈzɔːt/ | We have booked a resort by the sea. | Мы забронировали курорт у моря.
+sightseeing | осмотр достопримечательностей | /ˈsaɪtsiːɪŋ/ | We spent the whole day sightseeing. | Мы весь день осматривали достопримечательности.
+castle | замок | /ˈkɑːsl/ | The castle stands on a high hill. | Замок стоит на высоком холме.
+kingdom | королевство | /ˈkɪŋdəm/ | The kingdom has existed for centuries. | Королевство существует веками.
+princedom | княжество | /ˈprɪnsdəm/ | A princedom is smaller than a kingdom. | Княжество меньше королевства.
+come back | возвращаться | /ˌkʌm ˈbæk/ | I will come back next summer. | Я вернусь следующим летом.
+explore | исследовать | /ɪkˈsplɔː/ | We want to explore the old town. | Мы хотим исследовать старый город.
+previous | предыдущий | /ˈpriːviəs/ | The previous trip was much quieter. | Предыдущая поездка была гораздо тише.
+
+# --- учёба и работа ---
+pupil | ученик (школьник) | /ˈpjuːpɪl/ | Every pupil has a new exercise book. | У каждого ученика новая тетрадь.
+student | студент, учащийся | /ˈstjuːdnt/ | She is a student at the university. | Она студентка университета.
+exercise | упражнение | /ˈeksəsaɪz/ | This exercise is harder than the previous one. | Это упражнение труднее предыдущего.
+handwriting | почерк | /ˈhændraɪtɪŋ/ | I cannot read his handwriting. | Я не могу разобрать его почерк.
+solve | решать (задачу, проблему) | /sɒlv/ | He has solved the problem himself. | Он сам решил эту задачу.
+speech | речь | /spiːtʃ/ | Her speech was short and clear. | Её речь была короткой и ясной.
+upload | загружать (на сервер) | /ˌʌpˈləʊd/ | Please upload the file today. | Загрузи файл, пожалуйста, сегодня.
+available | доступный, имеющийся | /əˈveɪləbl/ | The room is available from Monday. | Комната доступна с понедельника.
+expect | ожидать | /ɪkˈspekt/ | I expect an answer tomorrow. | Я жду ответа завтра.
+expectations | ожидания | /ˌekspekˈteɪʃnz/ | The trip went beyond our expectations. | Поездка превзошла наши ожидания.
+
+# --- впечатления ---
+exciting | захватывающий | /ɪkˈsaɪtɪŋ/ | The match was really exciting. | Матч был по-настоящему захватывающим.
+amazing | удивительный | /əˈmeɪzɪŋ/ | The view from the castle is amazing. | Вид из замка удивительный.
+adorable | очаровательный | /əˈdɔːrəbl/ | Their little dog is adorable. | Их собачка очаровательна.
+humble | скромный | /ˈhʌmbl/ | He stayed humble after the success. | После успеха он остался скромным.
+delicious | вкусный | /dɪˈlɪʃəs/ | The soup was absolutely delicious. | Суп был совершенно восхитительный.
+taste | пробовать на вкус; вкус | /teɪst/ | I have tasted this cheese before. | Я уже пробовал этот сыр раньше.
+noisy | шумный | /ˈnɔɪzi/ | The street is too noisy at night. | Улица слишком шумная по ночам.
+loudly | громко | /ˈlaʊdli/ | They were talking too loudly. | Они говорили слишком громко.
+fortunately | к счастью | /ˈfɔːtʃənətli/ | Fortunately, the rain has stopped. | К счастью, дождь закончился.
+illness | болезнь | /ˈɪlnəs/ | His illness lasted two weeks. | Его болезнь длилась две недели.
+
+# --- вещи и места ---
+whole | целый, весь | /həʊl/ | I have read the whole book. | Я прочитал всю книгу целиком.
+hole | дыра, отверстие | /həʊl/ | There is a hole in my pocket. | У меня дыра в кармане.
+necklace | ожерелье | /ˈnekləs/ | She has lost her silver necklace. | Она потеряла своё серебряное ожерелье.
+floor | пол; этаж | /flɔː/ | Our flat is on the fifth floor. | Наша квартира на пятом этаже.
+wooden | деревянный | /ˈwʊdn/ | They bought a wooden table. | Они купили деревянный стол.
+violin | скрипка | /ˌvaɪəˈlɪn/ | He has played the violin since childhood. | Он играет на скрипке с детства.
+under | под | /ˈʌndə/ | The cat is sleeping under the chair. | Кот спит под стулом.
+here | здесь | /hɪə/ | We have lived here for ten years. | Мы живём здесь десять лет.
+
+# --- люди и местоимения ---
+her | её (чья? кого?) | /hɜː/ | I have seen her sister today. | Я видел её сестру сегодня.
+his | его (чей?) | /hɪz/ | His handwriting is very neat. | Его почерк очень аккуратный.
+enemy | враг | /ˈenəmi/ | He has no enemies in this town. | У него нет врагов в этом городе.
+criminal | преступник; преступный | /ˈkrɪmɪnl/ | The criminal has been caught. | Преступника поймали.
+case | случай, дело | /keɪs/ | In this case we should wait. | В этом случае стоит подождать.

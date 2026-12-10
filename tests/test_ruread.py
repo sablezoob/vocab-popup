@@ -139,3 +139,31 @@ def test_each_word_of_a_phrase_keeps_its_stress():
 
     # одно ударение так и остаётся одним
     assert ruread.from_ipa("/ˌkætʃ ˈʌp/", "catch up").count(ruread.STRESS) == 1
+
+
+def test_t_and_s_in_a_row_are_not_one_sound():
+    """Слитного «ц» в английском нет.
+
+    Склейка давала «соц» вместо «сотс», а в sightseeing «т» и «с» и вовсе
+    из разных частей слова — получалось «сайциинг».
+    """
+    assert plain("thoughts", "/θɔːts/") == "сотс"
+    assert plain("tastes", "/teɪsts/") == "тэйстс"
+    assert plain("sightseeing", "/ˈsaɪtsiːɪŋ/") == "сайтсиинг"
+    # «ч» и «дж» остаются слитными — эти звуки настоящие
+    assert plain("catch", "/kætʃ/") == "кэч"
+
+
+def test_w_before_a_rounded_vowel_is_v():
+    """would — «вуд», а не «ууд»: перед «у» сама «у» не звучит.
+
+    Так и в привычных написаниях: Голливуд, Вулф. Перед остальными
+    гласными «w» остаётся «у»: уэйт, уотэр, уёрк.
+    """
+    assert plain("would", "/wʊd/") == "вуд"
+    assert plain("wooden", "/ˈwʊdn/") == "вудэн"
+    assert plain("woman", "/ˈwʊmən/") == "вумэн"
+
+    assert plain("wait", "/weɪt/") == "уэйт"
+    assert plain("water", "/ˈwɔːtə/") == "уотэр"
+    assert plain("work", "/wɜːk/") == "уёрк"
